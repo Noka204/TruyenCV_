@@ -1,0 +1,1832 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Hoc\\TruyenCV\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\readinghistory\\readinghistoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\readinghistory\\readinghistoryupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\readinghistory\\readinghistorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\readinghistory\\readinghistorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\readinghistory\\readinghistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\readinghistory\\readinghistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\readinghistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\readinghistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\comment\\commentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\comment\\commentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\chapterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\chapterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\chapter\\chaptercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\chapter\\chaptercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\bookmarkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\bookmarkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\bookmark\\bookmarkcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\bookmark\\bookmarkcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\bookmarkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\bookmarkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\ibookmarkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\ibookmarkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\ibookmarkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\ibookmarkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\bookmarkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\bookmarkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\storyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\storyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\storiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\storiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\storyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\storyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\istoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\istoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\truyencv.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\truyencv.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\bookmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\bookmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\readinghistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\readinghistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\comment\\commentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\comment\\commentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\comment\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\comment\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\chapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\chapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\truyencv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\truyencv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\story\\storyupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\story\\storyupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\story\\storycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\story\\storycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\author\\storybriefdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\author\\storybriefdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\rating\\ratingcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\rating\\ratingcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\rating\\ratingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\rating\\ratingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\rating\\ratinglistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\rating\\ratinglistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\story\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\story\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\story\\storylistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\story\\storylistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\chapterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\chapterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\iratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\iratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\rating\\ratingupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\rating\\ratingupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\followauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\followauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\followstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\followstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\chapterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\chapterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\author\\authorcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\author\\authorcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\author\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\author\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\chapter\\chapterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\chapter\\chapterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\truyencvdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\truyencvdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005828_change_story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005521_change_story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005301_change_story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\author\\authorupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\author\\authorupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\author\\authorlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\author\\authorlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\genre\\genreupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\genre\\genreupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\genre\\genrecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\genre\\genrecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\iratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\iratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\genre\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\genre\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\genre\\genrelistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\genre\\genrelistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\istoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\istoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\storygenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\storygenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\migrations\\truyencvdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\migrations\\truyencvdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\migrations\\20251217102052_change.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\migrations\\20251217102052_change.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\migrations\\20251217031314_initialcreate_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\migrations\\20251217031314_initialcreate_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\migrations\\20251217021859_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\migrations\\20251217021859_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\truyencv.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\truyencv.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\migrations\\20251217102052_change.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\migrations\\20251217102052_change.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\chapter\\chapterlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\chapter\\chapterlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\chapter\\chapterupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\chapter\\chapterupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\ichapterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\ichapterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\ichapterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\ichapterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\migrations\\20251219010017_change_story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\migrations\\20251219010017_change_story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\comment\\commentlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\comment\\commentlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\icommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\commentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\icommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\readinghistory\\readinghistorylistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\readinghistory\\readinghistorylistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\interface\\ireadinghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\interface\\ireadinghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\data\\repositories\\implementation\\readinghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\data\\repositories\\implementation\\readinghistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\iservice\\ireadinghistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\iservice\\ireadinghistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\services\\implementation\\readinghistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\services\\implementation\\readinghistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\bookmark\\bookmarkdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\bookmark\\bookmarkdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|c:\\hoc\\truyencv\\backend\\truyencv\\dtos\\bookmark\\bookmarklistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FCD2A6-4E5F-4263-818E-A664B1B68F9E}|TruyenCV\\TruyenCV.csproj|solutionrelative:truyencv\\dtos\\bookmark\\bookmarklistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadingHistoryDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:10.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReadingHistoryCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:22.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReadingHistoryUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:28.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Program.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Program.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Program.cs",
+              "RelativeToolTip": "TruyenCV\\Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAnwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:49:25.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReadingHistoriesController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\ReadingHistoriesController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\ReadingHistoriesController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\ReadingHistoriesController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\ReadingHistoriesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:59:18.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Comment.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Comment.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:51:01.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookmarksController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\BookmarksController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\BookmarksController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\BookmarksController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\BookmarksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:04:19.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChaptersController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\ChaptersController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\ChaptersController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\ChaptersController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\ChaptersController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:51:19.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommentCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Comment\\CommentCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Comment\\CommentCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:47:36.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommentsController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\CommentsController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\CommentsController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\CommentsController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\CommentsController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAIwGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:49:07.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChapterCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Chapter\\ChapterCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Chapter\\ChapterCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:50:50.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookmarkCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Bookmark\\BookmarkCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Bookmark\\BookmarkCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Bookmark\\BookmarkCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Bookmark\\BookmarkCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:03:42.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IBookmarkService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IBookmarkService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IBookmarkService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IBookmarkService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IBookmarkService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:04:00.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\CommentService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\CommentService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\CommentService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\CommentService.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAIBZwBkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:48:53.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookmarkRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\BookmarkRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\BookmarkRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\BookmarkRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\BookmarkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:03:56.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookmarkService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\BookmarkService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\BookmarkService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\BookmarkService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\BookmarkService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:04:08.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA5wAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T04:46:47.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IBookmarkRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IBookmarkRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IBookmarkRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IBookmarkRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IBookmarkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:03:49.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StoryRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\StoryRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\StoryRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\StoryRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\StoryRepository.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwIMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:31:22.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:35:20.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StoryService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\StoryService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\StoryService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\StoryService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\StoryService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwE0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:35:18.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IStoryService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IStoryService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IStoryService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IStoryService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IStoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:34:15.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StoriesController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\StoriesController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\StoriesController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\StoriesController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\StoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:43:49.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TruyenCV.http",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\TruyenCV.http",
+              "RelativeDocumentMoniker": "TruyenCV\\TruyenCV.http",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\TruyenCV.http",
+              "RelativeToolTip": "TruyenCV\\TruyenCV.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-17T01:49:13.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "BookmarkDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Bookmark\\BookmarkDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Bookmark\\BookmarkDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Bookmark\\BookmarkDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Bookmark\\BookmarkDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:03:35.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Bookmark.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Bookmark.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Bookmark.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Bookmark.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Bookmark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:50:11.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "BookmarkListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Bookmark\\BookmarkListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Bookmark\\BookmarkListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Bookmark\\BookmarkListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Bookmark\\BookmarkListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:03:39.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReadingHistory.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\ReadingHistory.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\ReadingHistory.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\ReadingHistory.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\ReadingHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:50:45.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "ReadingHistoryListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\ReadingHistory\\ReadingHistoryListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:15.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "ReadingHistoryService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\ReadingHistoryService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\ReadingHistoryService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\ReadingHistoryService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\ReadingHistoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:59:04.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "IReadingHistoryService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IReadingHistoryService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IReadingHistoryService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IReadingHistoryService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IReadingHistoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:51.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "ReadingHistoryRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\ReadingHistoryRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\ReadingHistoryRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\ReadingHistoryRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\ReadingHistoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:46.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "IReadingHistoryRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IReadingHistoryRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IReadingHistoryRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IReadingHistoryRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IReadingHistoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:58:35.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:08:58.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CommentUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Comment\\CommentUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Comment\\CommentUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:47:42.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "CommentListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Comment\\CommentListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Comment\\CommentListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:47:50.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "CommentRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\CommentRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\CommentRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\CommentRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\CommentRepository.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAABRwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:48:29.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "ICommentService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\ICommentService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\ICommentService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\ICommentService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\ICommentService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIBYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:48:39.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "ICommentRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\ICommentRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\ICommentRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\ICommentRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\ICommentRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAEBgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:48:09.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CommentDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Comment\\CommentDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Comment\\CommentDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Comment\\CommentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:47:31.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Chapter.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Chapter.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Chapter.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Chapter.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Chapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:49:48.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Story.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Story.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Story.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Story.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Story.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA+wCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:49:09.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TruyenCV.csproj",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\TruyenCV.csproj",
+              "RelativeDocumentMoniker": "TruyenCV\\TruyenCV.csproj",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\TruyenCV.csproj",
+              "RelativeToolTip": "TruyenCV\\TruyenCV.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T02:07:41.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StoryBriefDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\StoryBriefDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Author\\StoryBriefDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\StoryBriefDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Author\\StoryBriefDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:51:28.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StoryUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Story\\StoryUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Story\\StoryUpdateDTO.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAMBUwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:30:34.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "StoryCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Story\\StoryCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Story\\StoryCreateDTO.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAMBUwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:30:20.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RatingsController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\RatingsController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\RatingsController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\RatingsController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\RatingsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:12:26.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\appsettings.json",
+              "RelativeDocumentMoniker": "TruyenCV\\appsettings.json",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\appsettings.json",
+              "RelativeToolTip": "TruyenCV\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T01:49:23.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RatingCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Rating\\RatingCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Rating\\RatingCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:14.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\GenresController.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Controllers\\GenresController.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Controllers\\GenresController.cs",
+              "RelativeToolTip": "TruyenCV\\Controllers\\GenresController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:47:31.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RatingListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Rating\\RatingListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Rating\\RatingListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:02.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RatingDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Rating\\RatingDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Rating\\RatingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:06.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "StoryListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Story\\StoryListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Story\\StoryListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:29:51.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "StoryDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Story\\StoryDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Story\\StoryDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Story\\StoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:30:05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthorRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\AuthorRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\AuthorRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\AuthorRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\AuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T04:47:10.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IGenreRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IGenreRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IGenreRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IGenreRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IGenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:41:11.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IAuthService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IAuthService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:35:05.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "RatingService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\RatingService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\RatingService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\RatingService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\RatingService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:12:10.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\JwtTokenService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\JwtTokenService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\JwtTokenService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:50:34.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GenreService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\GenreService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\GenreService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\GenreService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\GenreService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:41:54.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ChapterService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\ChapterService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\ChapterService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\ChapterService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\ChapterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:51:11.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\AuthService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\AuthService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\AuthService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\AuthService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:35:13.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\AuthorService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\Implementation\\AuthorService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\Implementation\\AuthorService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\Implementation\\AuthorService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:09:48.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IRatingService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IRatingService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IRatingService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IRatingService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IRatingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:58.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RatingUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Rating\\RatingUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Rating\\RatingUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Rating\\RatingUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:23.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Auth\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Auth\\RegisterDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Auth\\RegisterDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Auth\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:34:58.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Auth\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Auth\\LoginDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Auth\\LoginDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Auth\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:35:00.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FollowAuthor.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\FollowAuthor.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\FollowAuthor.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\FollowAuthor.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\FollowAuthor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:11:31.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "FollowStory.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\FollowStory.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\FollowStory.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\FollowStory.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\FollowStory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:12:04.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Genre.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Genre.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:48:50.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Rating.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Rating.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Rating.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Rating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:50:30.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TruyenCV\\appsettings.Development.json",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\appsettings.Development.json",
+              "RelativeToolTip": "TruyenCV\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T07:34:32.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Settings\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Settings\\JwtSettings.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Settings\\JwtSettings.cs",
+              "RelativeToolTip": "TruyenCV\\Settings\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:45:35.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ChapterRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\ChapterRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\ChapterRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\ChapterRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\ChapterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:51:00.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "GenreRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\GenreRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\GenreRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\GenreRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\GenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:41:25.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RatingRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\RatingRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Implementation\\RatingRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Implementation\\RatingRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Implementation\\RatingRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:50.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IJwtTokenService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:50:28.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IGenreService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IGenreService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IGenreService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IGenreService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IGenreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:41:41.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AuthResponseDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:35:02.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "AuthorCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Author\\AuthorCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Author\\AuthorCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:48:17.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AuthorDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Author\\AuthorDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Author\\AuthorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:35:04.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "RoleSeeder.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\RoleSeeder.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\RoleSeeder.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\RoleSeeder.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\RoleSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T03:35:34.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ChapterDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Chapter\\ChapterDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Chapter\\ChapterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:50:48.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "20251219005521_change_story.cs",
+              "DocumentMoniker": "C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005521_change_story.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005521_change_story.cs",
+              "ToolTip": "C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005521_change_story.cs",
+              "RelativeToolTip": "..\\..\\..\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005521_change_story.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:55:21.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "20251219010017_change_story.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219010017_change_story.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Migrations\\20251219010017_change_story.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219010017_change_story.cs",
+              "RelativeToolTip": "TruyenCV\\Migrations\\20251219010017_change_story.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T01:00:17.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20251219005828_change_story.cs",
+              "DocumentMoniker": "C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005828_change_story.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005828_change_story.cs",
+              "ToolTip": "C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005828_change_story.cs",
+              "RelativeToolTip": "..\\..\\..\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005828_change_story.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:58:29.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "TruyenCVDbContext.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\TruyenCVDbContext.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\TruyenCVDbContext.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\TruyenCVDbContext.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\TruyenCVDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA8wEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:14:26.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "20251219005301_change_story.cs",
+              "DocumentMoniker": "C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005301_change_story.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005301_change_story.cs",
+              "ToolTip": "C:\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005301_change_story.cs",
+              "RelativeToolTip": "..\\..\\..\\FlutterProjects\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251219005301_change_story.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:53:01.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "AuthorUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Author\\AuthorUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Author\\AuthorUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:48:40.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AuthorListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Author\\AuthorListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Author\\AuthorListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Author\\AuthorListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:46:40.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "GenreUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Genre\\GenreUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Genre\\GenreUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:40:47.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "GenreCreateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreCreateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Genre\\GenreCreateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreCreateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Genre\\GenreCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:40:30.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IAuthorService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IAuthorService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:09:14.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "IRatingRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IRatingRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IRatingRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IRatingRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IRatingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:11:35.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "SD.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\SD.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\SD.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\SD.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\SD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:10:56.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "ChapterListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Chapter\\ChapterListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Chapter\\ChapterListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:50:44.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "ChapterUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Chapter\\ChapterUpdateDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Chapter\\ChapterUpdateDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Chapter\\ChapterUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:50:52.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "IChapterService.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IChapterService.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Services\\IService\\IChapterService.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Services\\IService\\IChapterService.cs",
+              "RelativeToolTip": "TruyenCV\\Services\\IService\\IChapterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:51:03.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "IChapterRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IChapterRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IChapterRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IChapterRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IChapterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:50:55.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "GenreDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Genre\\GenreDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Genre\\GenreDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:40:13.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "GenreListItemDTO.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreListItemDTO.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\DTOs\\Genre\\GenreListItemDTO.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\DTOs\\Genre\\GenreListItemDTO.cs",
+              "RelativeToolTip": "TruyenCV\\DTOs\\Genre\\GenreListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:39:23.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IStoryRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IStoryRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IStoryRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IStoryRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IStoryRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAABBwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:30:56.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "StoryGenre.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\StoryGenre.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\StoryGenre.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\StoryGenre.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\StoryGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:49:28.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Models\\Author.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Models\\Author.cs",
+              "RelativeToolTip": "TruyenCV\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:09:42.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "IAuthorRepository.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IAuthorRepository.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Data\\Repositories\\Interface\\IAuthorRepository.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Data\\Repositories\\Interface\\IAuthorRepository.cs",
+              "RelativeToolTip": "TruyenCV\\Data\\Repositories\\Interface\\IAuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T04:47:27.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "TruyenCVDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\TruyenCVDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Migrations\\TruyenCVDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\TruyenCVDbContextModelSnapshot.cs",
+              "RelativeToolTip": "TruyenCV\\Migrations\\TruyenCVDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAGQCAAAAAAAAAAAQwFsDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:05:33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "20251217102052_change.Designer.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217102052_change.Designer.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Migrations\\20251217102052_change.Designer.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217102052_change.Designer.cs",
+              "RelativeToolTip": "TruyenCV\\Migrations\\20251217102052_change.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:58:21.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "20251217102052_change.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217102052_change.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Migrations\\20251217102052_change.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217102052_change.cs",
+              "RelativeToolTip": "TruyenCV\\Migrations\\20251217102052_change.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwDYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:20:52.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "20251217031314_InitialCreate_1.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217031314_InitialCreate_1.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Migrations\\20251217031314_InitialCreate_1.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217031314_InitialCreate_1.cs",
+              "RelativeToolTip": "TruyenCV\\Migrations\\20251217031314_InitialCreate_1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T03:13:14.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "20251217021859_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217021859_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TruyenCV\\Migrations\\20251217021859_InitialCreate.cs",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\Migrations\\20251217021859_InitialCreate.cs",
+              "RelativeToolTip": "TruyenCV\\Migrations\\20251217021859_InitialCreate.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAQwKkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T02:18:59.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "TruyenCV",
+              "DocumentMoniker": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\TruyenCV.csproj",
+              "RelativeDocumentMoniker": "TruyenCV\\TruyenCV.csproj",
+              "ToolTip": "C:\\Hoc\\TruyenCV\\Backend\\TruyenCV\\TruyenCV.csproj",
+              "RelativeToolTip": "TruyenCV\\TruyenCV.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-17T01:58:40.8Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 374,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

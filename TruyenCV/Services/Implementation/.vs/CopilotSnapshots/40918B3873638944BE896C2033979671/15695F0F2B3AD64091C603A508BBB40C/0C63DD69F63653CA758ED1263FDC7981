@@ -1,0 +1,133 @@
+﻿using Microsoft.AspNetCore.Identity;
+using TruyenCV.Dtos.Auth;
+using TruyenCV.Models;
+using TruyenCV.Services.IService;
+
+namespace TruyenCV.Services.Implementation;
+
+public class AuthService : IAuthService
+{
+    private readonly UserManager<ApplicationUser> _userManager;
+    private readonly SignInManager<ApplicationUser> _signInManager;
+    private readonly ILogger<AuthService> _logger;
+
+    public AuthService(
+        UserManager<ApplicationUser> userManager,
+        SignInManager<ApplicationUser> signInManager,
+        ILogger<AuthService> logger)
+    {
+        _userManager = userManager;
+        _signInManager = signInManager;
+        _logger = logger;
+    }
+
+    public async Task<(bool Success, string Message, AuthResponseDTO? Data)> RegisterAsync(RegisterDTO dto)
+    {
+        try
+        {
+            // Validate input
+            if (string.IsNullOrWhiteSpace(dto.Email) || string.IsNullOrWhiteSpace(dto.FullName) ||
+                string.IsNullOrWhiteSpace(dto.Password) || string.IsNullOrWhiteSpace(dto.ConfirmPassword))
+            {
+                return (false, "Dữ liệu không được để trống.", null);
+            }
+
+            if (dto.Password != dto.ConfirmPassword)
+            {
+                return (false, "Mật khẩu không khớp.", null);
+            }
+
+            if (dto.Password.Length < 6)
+            {
+                return (false, "Mật khẩu phải có ít nhất 6 ký tự.", null);
+            }
+
+            // Check if email already exists
+            var existingUser = await _userManager.FindByEmailAsync(dto.Email);
+            if (existingUser is not null)
+            {
+                return (false, "Email đã được đăng ký.", null);
+            }
+
+            // Create new user
+            var user = new ApplicationUser
+            {
+                Email = dto.Email.Trim(),
+                UserName = dto.Email.Trim(),
+                FullName = dto.FullName.Trim()
+            };
+
+            var result = await _userManager.CreateAsync(user, dto.Password);
+
+            if (!result.Succeeded)
+            {
+                var errors = string.Join(", ", result.Errors.Select(e => e.Description));
+                return (false, $"Đăng ký thất bại: {errors}", null);
+            }
+
+            // Assign default role "Customer"
+            var roleResult = await _userManager.AddToRoleAsync(user, "Customer");
+            if (!roleResult.Succeeded)
+            {
+                _logger.LogWarning($"Failed to assign Customer role to user {user.Id}");
+            }
+
+            var response = new AuthResponseDTO
+            {
+                UserId = user.Id,
+                Email = user.Email,
+                FullName = user.FullName,
+                UserName = user.UserName
+            };
+
+            return (true, "Đăng ký thành công.", response);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Register error: {ex.Message}");
+            return (false, "Đăng ký thất bại. Vui lòng thử lại.", null);
+        }
+    }
+
+    public async Task<(bool Success, string Message, AuthResponseDTO? Data)> LoginAsync(LoginDTO dto)
+    {
+        try
+        {
+            // Validate input
+            if (string.IsNullOrWhiteSpace(dto.Email) || string.IsNullOrWhiteSpace(dto.Password))
+            {
+                return (false, "Email và mật khẩu không được để trống.", null);
+            }
+
+            // Find user
+            var user = await _userManager.FindByEmailAsync(dto.Email);
+            if (user is null)
+            {
+                return (false, "Email hoặc mật khẩu không đúng.", null);
+            }
+
+            // Check password
+            var result = await _signInManager.PasswordSignInAsync(user.UserName, dto.Password, false, false);
+
+            if (!result.Succeeded)
+            {
+                return (false, "Email hoặc mật khẩu không đúng.", null);
+            }
+
+            var response = new AuthResponseDTO
+            {
+                UserId = user.Id,
+                Email = user.Email,
+                FullName = user.FullName,
+                UserName = user.UserName
+            };
+
+            return (true, "Đăng nhập thành công.", response);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Login error: {ex.Message}");
+            return (false, "Đăng nhập thất bại. Vui lòng thử lại.", null);
+        }
+    }
+}

@@ -1,0 +1,95 @@
+﻿using TruyenCV.Services.IService;
+
+namespace TruyenCV.Services.Implementation;
+
+public class FileUploadService : IFileUploadService
+{
+    private readonly IWebHostEnvironment _environment;
+    private readonly IHttpContextAccessor _httpContextAccessor;
+    private readonly string[] _allowedExtensions = { ".jpg", ".jpeg", ".png", ".gif", ".webp" };
+    private const long MaxFileSize = 5 * 1024 * 1024; // 5MB
+
+    public FileUploadService(IWebHostEnvironment environment, IHttpContextAccessor httpContextAccessor)
+    {
+        _environment = environment;
+        _httpContextAccessor = httpContextAccessor;
+    }
+
+    public async Task<string> UploadImageAsync(IFormFile file, string folderName)
+    {
+        // Validate file
+        if (file == null || file.Length == 0)
+            throw new ArgumentException("File không được để trống.");
+
+        if (file.Length > MaxFileSize)
+            throw new ArgumentException("Kích thước file không được vượt quá 5MB.");
+
+        var extension = Path.GetExtension(file.FileName).ToLower();
+        if (!_allowedExtensions.Contains(extension))
+            throw new ArgumentException("Chỉ hỗ trợ các định dạng: .jpg, .jpeg, .png, .gif, .webp");
+
+        try
+        {
+            // Create uploads directory in wwwroot with specified folder name
+            var uploadsDir = Path.Combine(_environment.WebRootPath, folderName);
+            if (!Directory.Exists(uploadsDir))
+                Directory.CreateDirectory(uploadsDir);
+
+            // Generate unique filename
+            var fileName = $"{Guid.NewGuid()}{extension}";
+            var filePath = Path.Combine(uploadsDir, fileName);
+
+            // Save file
+            using (var stream = new FileStream(filePath, FileMode.Create))
+            {
+                await file.CopyToAsync(stream);
+            }
+
+            // Return relative URL path
+            return $"{folderName}/{fileName}";
+        }
+        catch (Exception ex)
+        {
+            throw new InvalidOperationException("Lỗi khi tải lên file. Vui lòng thử lại.", ex);
+        }
+    }
+
+    public async Task DeleteImageAsync(string imagePath)
+    {
+        if (string.IsNullOrWhiteSpace(imagePath))
+            return;
+
+        try
+        {
+            var fullPath = Path.Combine(_environment.WebRootPath, imagePath);
+            
+            // Ensure the path is within the wwwroot directory (security check)
+            var webRootPath = Path.GetFullPath(_environment.WebRootPath);
+            var fullPathNormalized = Path.GetFullPath(fullPath);
+            
+            if (!fullPathNormalized.StartsWith(webRootPath))
+                throw new InvalidOperationException("Không thể xóa file này.");
+
+            if (File.Exists(fullPath))
+                File.Delete(fullPath);
+        }
+        catch (Exception ex)
+        {
+            // Log the error but don't throw - file might already be deleted
+            System.Diagnostics.Debug.WriteLine($"Lỗi khi xóa file: {ex.Message}");
+        }
+    }
+
+    public string GetImageUrl(string imagePath)
+    {
+        if (string.IsNullOrWhiteSpace(imagePath))
+            return string.Empty;
+
+        var context = _httpContextAccessor.HttpContext;
+        if (context == null)
+            return imagePath;
+
+        var baseUrl = $"{context.Request.Scheme}://{context.Request.Host}";
+        return $"{baseUrl}/{imagePath}";
+    }
+}
