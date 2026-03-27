@@ -130,7 +130,7 @@ public class StoriesController : ControllerBase
     }
 
     [HttpPost("create")]
-    [Consumes("multipart/form-data")]
+    [Consumes("multipart/form-data", "application/x-www-form-urlencoded")]
     public async Task<IActionResult> Create([FromForm] StoryCreateDTO dto)
     {
         if (!ModelState.IsValid)
@@ -152,7 +152,7 @@ public class StoriesController : ControllerBase
     }
 
     [HttpPut("update-{id:int}")]
-    [Consumes("multipart/form-data")]
+    [Consumes("multipart/form-data", "application/x-www-form-urlencoded")]
     public async Task<IActionResult> Update(int id, [FromForm] StoryUpdateDTO dto)
     {
         if (!ModelState.IsValid)

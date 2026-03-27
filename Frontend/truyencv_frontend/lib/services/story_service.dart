@@ -108,10 +108,35 @@ class StoryService {
   // Tạo truyện mới
   Future<ApiResponse<Story?>> createStory(StoryCreateDTO dto) async {
     try {
+      // Tạo form data body
+      final Map<String, String> formData = {
+        'title': dto.title,
+        'authorId': dto.authorId.toString(),
+        'status': dto.status,
+      };
+      
+      if (dto.description != null && dto.description!.isNotEmpty) {
+        formData['description'] = dto.description!;
+      }
+      if (dto.coverImage != null && dto.coverImage!.isNotEmpty) {
+        formData['coverImage'] = dto.coverImage!;
+      }
+      if (dto.primaryGenreId != null) {
+        formData['primaryGenreId'] = dto.primaryGenreId.toString();
+      }
+
+      // Encode form data với UTF-8
+      final encodedBody = formData.entries
+          .map((e) => '${Uri.encodeComponent(e.key)}=${Uri.encodeComponent(e.value)}')
+          .join('&');
+
       final response = await _client.post(
         Uri.parse('${ApiConfig.storiesEndpoint}/create'),
-        headers: {'Content-Type': 'application/json'},
-        body: json.encode(dto.toJson()),
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded; charset=utf-8',
+          'Accept': 'application/json',
+        },
+        body: encodedBody,
       );
 
       final jsonData = json.decode(response.body) as Map<String, dynamic>;
@@ -135,10 +160,35 @@ class StoryService {
   // Cập nhật truyện
   Future<ApiResponse<Story?>> updateStory(int id, StoryUpdateDTO dto) async {
     try {
+      // Tạo form data body
+      final Map<String, String> formData = {
+        'title': dto.title,
+        'authorId': dto.authorId.toString(),
+        'status': dto.status,
+      };
+      
+      if (dto.description != null && dto.description!.isNotEmpty) {
+        formData['description'] = dto.description!;
+      }
+      if (dto.coverImage != null && dto.coverImage!.isNotEmpty) {
+        formData['coverImage'] = dto.coverImage!;
+      }
+      if (dto.primaryGenreId != null) {
+        formData['primaryGenreId'] = dto.primaryGenreId.toString();
+      }
+
+      // Encode form data với UTF-8
+      final encodedBody = formData.entries
+          .map((e) => '${Uri.encodeComponent(e.key)}=${Uri.encodeComponent(e.value)}')
+          .join('&');
+
       final response = await _client.put(
         Uri.parse('${ApiConfig.storiesEndpoint}/update-$id'),
-        headers: {'Content-Type': 'application/json'},
-        body: json.encode(dto.toJson()),
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded; charset=utf-8',
+          'Accept': 'application/json',
+        },
+        body: encodedBody,
       );
 
       final jsonData = json.decode(response.body) as Map<String, dynamic>;
